@@ -1,16 +1,19 @@
-## Hi there 👋
+# Morning, I'm RichardO40482 🌱
 
-<!--
-**RichardO40482/RichardO40482** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer who loves football
 
-Here are some ideas to get you started:
+> Game developer | Bash. Currently learning Zig. Enjoys self-hosting. Hebrew & Czech speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Building a side project that keeps growing; Exploring type systems; Learning Bash and Haskell.
+
+**What do you work with?**
+Go & Docker, Rust, HTML & CSS, Kotlin & Android, Rust & Linux, SQL & PostgreSQL.
+
+**What do you do?**
+I'm a web developer. Enjoy the process. Based in Kyoto.
+
+**Any fun fact?**
+I once fixed a bug by deleting code.
+
+_Cheers!_
